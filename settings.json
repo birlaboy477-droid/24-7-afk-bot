@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": ekchoribotisis1.aternos.me
+    "port": 54232
     "version": "1.20.1",
     "try-creative": false
   },
