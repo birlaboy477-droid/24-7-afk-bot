@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": ekchoribotisis1.aternos.me
+    "ip": "ekchoribotisis1.aternos.me",
     "port": 54232
     "version": "1.20.1",
     "try-creative": false
